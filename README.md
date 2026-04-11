@@ -1,4 +1,7 @@
 # Wacky Time: The Caine chatbot
+![GitHub Release](https://img.shields.io/github/v/release/WinRWCG5Fan/wacky-time) ![GitHub contributors](https://img.shields.io/github/contributors/WinRWCG5Fan/wacky-time)
+
+
 ![Screenshot of the program](https://github.com/WinRWCG5Fan/wacky-time/blob/main/screenshot.png "Screenshot of the program")
 
 A legacy **Visual Basic 2005** application that interfaces with the **Gemini 2.5 Flash API**.
